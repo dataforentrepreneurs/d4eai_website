@@ -263,7 +263,7 @@ if exist "scripts\\onboarding_dashboard.py" (
 
 :: 2. Handle download or auto-upgrade if older release is cached
 if not exist "%USERPROFILE%\\DIAD\\scripts\\onboarding_dashboard.py" goto do_download
-findstr /c:"v1.2.0" "%USERPROFILE%\\DIAD\\scripts\\onboarding_dashboard.py" >nul 2>&1
+findstr /c:"v1.2.1" "%USERPROFILE%\\DIAD\\scripts\\onboarding_dashboard.py" >nul 2>&1
 if errorlevel 1 goto do_download
 goto run_setup
 
